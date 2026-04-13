@@ -1,0 +1,344 @@
+:root {
+    --main-color: #1e3a8a;
+    --black: #13131a;
+    --bg: #010103;
+    --border: 0.1rem solid rgba(255,255,255,0.3);
+    font-size: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+    font-family: "Cinzel", serif;
+}
+
+body {
+    background-color: var(--bg);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color: var(--bg);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    position: relative; 
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 60px;
+}
+
+
+.navbar {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+}
+
+
+.navbar a {
+    margin: 0 1rem;
+    color: #fff;
+    font-size: 1.8rem;
+}
+
+
+.navbar a:hover {
+    color: #aaa;
+    border-bottom: 0.1rem solid #aaa;
+    padding-bottom: 0.5rem;
+}
+
+.icons{
+    margin-left: auto; 
+    display: flex;
+    align-items: center;
+
+}
+
+.icons img {
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.icons img:hover{
+   width: 40px;
+   height: 40px;
+}
+.btn {
+    background: #1e3a8a;
+    color: #fff;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    display: inline-block;
+}
+
+.btn:hover{
+    letter-spacing: 0.1rem;
+}
+.home-container {
+    width: 100vw;
+    height: 100vh;
+
+    margin-left: calc(-15%);
+    margin-right: calc(-15%);
+
+    background: url("./img/eagora1.jpg") no-repeat center;
+    background-size: cover;
+    background-size: contain;
+    background-color: black;
+}
+
+.home-container section{
+       display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    min-height: 100vh;
+}
+
+.content{
+    max-width: 60rem;
+
+}
+
+.home-container .content {
+    max-width: 60rem;
+    padding: 2rem;
+}
+
+.content h3{
+    font-size: 6rem;
+    color: #fff;
+}
+.content p{
+    
+       font-size: 2rem;
+    color: #fff;
+    margin: 1rem 0 2rem;
+}
+
+
+.title{
+    font-size: 4rem;
+    color: #1e3a8a;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+}
+
+.title span{
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.about .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--black);
+    gap: 3rem;
+}
+.about .row .content{
+    padding: 2rem;
+}
+
+.about .row .content h3 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+.about .row .content {
+    flex: 1;
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #fff;
+    padding: 1rem 0;
+    line-height: 1.8;
+
+}
+
+.about .row .container-image {
+    flex: 1;
+}
+
+.about .row .container-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.menu .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+.menu .box-container .box{
+     text-align: center;
+    border: var(--border);
+    padding: 2rem;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.menu .box-container .box h3 {
+    min-height: 5rem;
+}
+
+.menu .box-container .box p {
+    min-height: 8rem;
+}
+
+.menu .box-container .box .btn {
+    margin-top: auto;
+}
+
+.menu .box-container .box p {
+    color: #fff;
+    font-size: 1.4rem;
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+
+.menu .box-container .box img {
+    
+      width: 100%;
+    height: 20rem;
+    object-fit: contain;
+    background-color: #000; 
+
+}
+.menu .box-container .box h3{
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.menu .box-container .box .price{
+    color: #fff;
+    font-size: 2.5rem;
+    padding: 0.5rem 0;
+}
+.menu .box-container .box:hover{
+    background-color: #fff;
+}
+
+.menu .box-container .box:hover>*{
+    color: var(--black);
+}
+
+.footer{
+    text-align: center;
+    color: #fff;
+    padding: 2rem;
+    border-top: var(--border);
+    margin-top: 2rem;
+}
+
+body {
+    background-color: var(--bg);
+    margin: 0 15%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.footer img {
+    width: 120px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer img:hover {
+    transform: scale(1.1);
+}
+
+.footer {
+    padding: 2rem 4rem;
+}
+
+.review-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.review-text {
+    flex: 1;
+}
+
+.review-image {
+    flex: 1;
+}
+
+.review-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.review-image img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.review {
+    background-color: var(--bg);
+    color: #fff;
+}
+
+.review-text p {
+    color: #ccc;
+}
+
+.highlight {
+    color: #fff;
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
